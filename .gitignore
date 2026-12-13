@@ -1,12 +1,8 @@
+venv/
 .env
 .env.*
 !.env.example
-.venv/
-venv/
 __pycache__/
 *.pyc
-vectorstore/
-.streamlit/secrets.toml
-uploaded_files/
+chroma_db/
 .DS_Store
-Thumbs.db
